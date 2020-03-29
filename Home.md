@@ -1,5 +1,5 @@
 Welcome to the TIASUSANTI_1800016130 wiki!
-Langkah-langkah :
+Langkah-langkah "Instalasi Angular" :
 
 1. Buka CMD 
 2. Ketikkan npm install -g @angular/cli
@@ -13,7 +13,7 @@ Langkah-langkah :
 10. Lalu membuat codingan pada soal nomor 3 pada Sublime
 11. Terakhir, jika sudah selesai membuat codingan, simpan pada file app dengan nama HalamanUtama.html
 
-- Contoh hasil gambar nya seperti berikut:
+- Screenshoot langkah setiap proses pembuatan:
 
 ![image](https://user-images.githubusercontent.com/62322069/77837385-f8b50c00-7192-11ea-8c87-6b5d812a23f6.png)
 
