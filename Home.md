@@ -14,6 +14,7 @@ Langkah-langkah :
 11. Terakhir, jika sudah selesai membuat codingan, simpan pada file app dengan nama HalamanUtama.html
 
 - Contoh hasil gambar nya seperti berikut:
+
 ![image](https://user-images.githubusercontent.com/62322069/77837385-f8b50c00-7192-11ea-8c87-6b5d812a23f6.png)
 
 ![image](https://user-images.githubusercontent.com/62322069/77837390-08cceb80-7193-11ea-8e34-de5baaa5d4ca.png)
