@@ -22,7 +22,7 @@ Langkah-langkah dalam mengerjakan Navigasi pada Angular yaitu:
 ![WhatsApp Image 2020-04-02 at 00 01 09](https://user-images.githubusercontent.com/62322069/78169576-cf8ac900-747b-11ea-8743-62e7e1242b09.jpeg)
 
 8. Lalu, membuat router untuk mengarahkan tiap-tiap opsi kepada halamannya masing-masing degan menambahkan kode _routerLink="/home"_seperti pada gambar berikut. Begitupun pada opsi-opsi selanjutnya
-![WhatsApp Image 2020-04-02 at 00 08 55](https://user-images.githubusercontent.com/62322069/78169735-14166480-747c-11ea-86ad-3e7621068df8.jpeg)
+
 
 9. Maka, hasilnya seperti gambar berikut
 ![WhatsApp Image 2020-04-02 at 00 10 06](https://user-images.githubusercontent.com/62322069/78169802-2d1f1580-747c-11ea-8613-b99be83aa1be.jpeg)
