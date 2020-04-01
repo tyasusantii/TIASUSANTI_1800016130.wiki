@@ -1,6 +1,6 @@
 Langkah-langkah dalam mengerjakan Navigasi pada Angular yaitu:
 
-1. Pertama, setting terlebih dahulu untuk file tampilan awal.html seperti berikut tambahkan urlnya seperti pada gambar sampai praktikum 10
+1. Pertama, setting terlebih dahulu untuk file tampilan awal "app.component.html" tambahkan urlnya seperti pada gambar berikut
 ![WhatsApp Image 2020-04-01 at 23 49 41](https://user-images.githubusercontent.com/62322069/78166668-5b4e2680-7477-11ea-81e2-c5a778a8e83f.jpeg)
 
 2. Maka, hasilnya akan seperti ini
@@ -15,7 +15,7 @@ Langkah-langkah dalam mengerjakan Navigasi pada Angular yaitu:
 5. Setelah itu, lihat pada file app.module.ts makan akan muncul tampilan seperti berikut
 ![image](https://user-images.githubusercontent.com/62322069/78172641-a15bb800-7480-11ea-925a-b201205027aa.png)
 
-6. Tahap selanjutnya, kita mengatur routing nya dengan membuka file app.routing.modules.ts dan menambahkan objek baru pada routes dan component seperti pada gambar berikut
+6. Tahap selanjutnya, kita mengatur routing nya dengan membuka file "app.routing.modules.ts" dan menambahkan objek baru pada routes dan component seperti pada gambar berikut
 ![WhatsApp Image 2020-04-02 at 00 05 38](https://user-images.githubusercontent.com/62322069/78169450-98b4b300-747b-11ea-80dc-8f8add7687fb.jpeg)
 
 7. Sehingga hasilnya seperti gambar berikut
