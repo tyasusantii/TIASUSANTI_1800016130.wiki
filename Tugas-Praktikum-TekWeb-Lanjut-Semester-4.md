@@ -13,7 +13,7 @@ Langkah-langkah dalam mengerjakan Navigasi pada Angular yaitu:
 ![WhatsApp Image 2020-04-02 at 00 11 19](https://user-images.githubusercontent.com/62322069/78169194-38be0c80-747b-11ea-9d7e-51150f1e8562.jpeg)
 
 5. Setelah itu, lihat pada file app.module.ts makan akan muncul tampilan seperti berikut
-![image](https://user-images.githubusercontent.com/62322069/78172412-38744000-7480-11ea-93ae-31534d5d8071.png)
+![image](https://user-images.githubusercontent.com/62322069/78172641-a15bb800-7480-11ea-925a-b201205027aa.png)
 
 6. Tahap selanjutnya, kita mengatur routing nya dengan membuka file app.routing.modules.ts dan menambahkan objek baru pada routes dan component seperti pada gambar berikut
 ![WhatsApp Image 2020-04-02 at 00 05 38](https://user-images.githubusercontent.com/62322069/78169450-98b4b300-747b-11ea-80dc-8f8add7687fb.jpeg)
