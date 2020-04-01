@@ -28,4 +28,3 @@ Langkah-langkah dalam mengerjakan Navigasi pada Angular yaitu:
 ![WhatsApp Image 2020-04-02 at 00 10 06](https://user-images.githubusercontent.com/62322069/78169802-2d1f1580-747c-11ea-8613-b99be83aa1be.jpeg)
 
 10. Dan yang terakhir push pada github 
-![WhatsApp Image 2020-04-02 at 00 10 06](https://user-images.githubusercontent.com/62322069/78170420-1dec9780-747d-11ea-8a24-d8e2d9de6736.jpeg)
